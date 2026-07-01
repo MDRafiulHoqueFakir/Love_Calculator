@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Love Calculator",
+    "slug": "love-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "lovecalculator",
+    "splash": {
+      "backgroundColor": "#FFE3EC",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rafiul.lovecalculator"
+    },
+    "android": {
+      "package": "com.rafiul.lovecalculator",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFE3EC"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

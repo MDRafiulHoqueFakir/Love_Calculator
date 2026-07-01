@@ -1,0 +1,16 @@
+{
+  "name": "love-calculator",
+  "version": "1.0.0",
+  "description": "Privacy-first, Valentine-themed Love Calculator (web + mobile API)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Md. Rafiul Hoque Fakir",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
